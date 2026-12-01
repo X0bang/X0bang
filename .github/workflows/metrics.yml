@@ -59,11 +59,11 @@ jobs:
           # Options
           user: X0bang
           template: classic
-          base: header, activity, community, repositories, metadata
+          base: repositories
           config_timezone: Asia/Shanghai
 
           # Plugins
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
 
-          config_order: header, activity, community, repositories, metadata, isocalendar
+          config_order: isocalendar, repositories

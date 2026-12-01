@@ -1,8 +1,10 @@
 <p align="center">
   <a href="https://boyuezhang.com">
-    <img src="./cover.svg" width="100%" alt="Boyue Zhang — pixel-art protein structures" />
+    <img src="./cover.svg" width="100%" alt="pixel-art protein structures" />
   </a>
 </p>
+
+<h3 align="center">X0bang</h3>
 
 <p align="center">
   <samp>
