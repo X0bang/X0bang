@@ -7,10 +7,10 @@
 <p align="center">
   <samp>
     <a href="https://boyuezhang.com">me</a> ∙
-    <a href="https://github.com/X0bang/charmm-gui-cli">charmm-gui-cli</a> ∙
-    <a href="https://github.com/X0bang/molecular-dynamics-skills">molecular-dynamics-skills</a> ∙
-    <a href="https://github.com/X0bang/procar3-md-simulation">procar3-md-simulation</a> ∙
-    <a href="https://github.com/X0bang/igem-zju-china-wiki-2026">igem-zju-china-wiki-2026</a>
+    <a href="https://github.com/X0bang/charmm-gui-cli">charmm</a> ∙
+    <a href="https://github.com/X0bang/molecular-dynamics-skills">md-skills</a> ∙
+    <a href="https://github.com/X0bang/procar3-md-simulation">procar3</a> ∙
+    <a href="https://github.com/X0bang/igem-zju-china-wiki-2026">igem</a>
   </samp>
 </p>
 
