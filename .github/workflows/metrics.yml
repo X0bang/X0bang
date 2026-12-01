@@ -39,11 +39,7 @@ jobs:
           plugin_languages_details: bytes-size, percentage
           plugin_languages_aliases: Jupyter Notebook:ipynb
 
-          plugin_followup: yes
-          plugin_followup_sections: user
-          plugin_followup_indepth: no
-
-          config_order: followup, languages
+          config_order: languages
 
   metrics-right:
     needs: metrics-left
