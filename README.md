@@ -1,16 +1,19 @@
-### Hi there 👋
+<h3 align="center">bang</h3>
 
-<!--
-**X0bang/X0bang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <samp>
+    <a href="https://boyuezhang.com">me</a> ∙
+    <a href="https://github.com/X0bang/charmm-gui-cli">charmm-gui-cli</a> ∙
+    <a href="https://github.com/X0bang/molecular-dynamics-skills">md-skills</a>
+  </samp>
+</p>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...s
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/X0bang">
+    <img width="400" align="top" src="https://raw.githubusercontent.com/X0bang/X0bang/main/metrics.left.svg" />
+  </a>
+  &emsp;
+  <a href="https://github.com/X0bang">
+    <img width="400" align="top" src="https://raw.githubusercontent.com/X0bang/X0bang/main/metrics.right.svg" />
+  </a>
+</p>
