@@ -5,6 +5,11 @@ on:
   workflow_dispatch:
   push: {branches: ["main"]}
 
+# 生成的 SVG 由 GITHUB_TOKEN 提交回仓库；它默认只读，这里放开写权限。
+# 上一次就是缺这一行，图生成了却提交失败（Resource not accessible by integration）。
+permissions:
+  contents: write
+
 # 两个 job 都会往 main 提交 SVG，串行跑避免互相冲突
 concurrency:
   group: metrics
@@ -42,6 +47,7 @@ jobs:
 
   metrics-right:
     needs: metrics-left
+    if: ${{ !cancelled() }}  # 左图失败也照样生成右图
     runs-on: ubuntu-latest
     steps:
       - name: right
